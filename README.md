@@ -54,3 +54,7 @@ Computer Science undergraduate from Sri Lanka 🇱🇰
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikilkumarasena@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikil-vilochana-0a78ba319)
+
+---
+
+*Thanks for stopping by my profile — feel free to explore my repositories and reach out if you'd like to collaborate!* ✨
